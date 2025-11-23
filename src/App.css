@@ -1,0 +1,97 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- COLOR VARIABLES (Flat Dark Theme) ---------- */
+:root {
+  --primary: #c9f06a;        /* Lime green */
+  --primary-dark: #9fd04a;   /* Slightly darker lime */
+
+  --accent: #eafff4;         /* Soft mint text for headings */
+  
+  --bg-dark-1: #0f1211;      /* Main background */
+  --bg-dark-2: #181c1a;      /* Section background */
+  --bg-dark-3: #1f2422;      /* Card background */
+
+  --gray-100: #e4e7e5;       
+  --gray-300: #b2b7b4;
+  --gray-600: #898e8b;
+  --gray-900: #2b2f2d;
+
+  --shadow-dark: rgba(0, 0, 0, 0.4);
+
+  --radius: 12px;
+}
+
+/* ---------- BODY ---------- */
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: var(--gray-100);
+  background: var(--bg-dark-1);  /* Solid flat background */
+  overflow-x: hidden;
+}
+
+/* Wrapper */
+.App {
+  text-align: center;
+  background: var(--bg-dark-1); /* No gradient */
+}
+
+/* Containers */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Section spacing */
+section {
+  padding: 100px 0;
+  background: var(--bg-dark-1); /* Flat section bg */
+}
+
+/* Section titles */
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: var(--primary);       /* lime */
+  color: var(--bg-dark-1);          /* black/dark text */
+  text-decoration: none;
+  border-radius: var(--radius);
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* Card backgrounds */
+.card {
+  background: var(--bg-dark-3);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px var(--shadow-dark);
+}
+
+/* Remove gradient utilities */
+.gradient-bg,
+.light-bg {
+  background: var(--bg-dark-2);  /* Flat fallback */
+}
